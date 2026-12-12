@@ -14,12 +14,8 @@ import folium
 import geopandas as gpd
 import matplotlib.pyplot as plt
 import pandas as pd
-import plotly.express as px
 import plotly.graph_objects as go
-import seaborn as sns
 from matplotlib.figure import Figure
-
-from .settings import REASON_COLORS, REASONS, SYRACUSE
 
 
 def make_heatmap(table: pd.DataFrame, title: str) -> Figure:

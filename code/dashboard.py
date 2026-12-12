@@ -11,19 +11,13 @@ from streamlit_folium import st_folium
 
 from pipeline import run
 from saltcity import (
-    REASONS,
     busy_table,
     close,
-    demand_by_zip,
-    make_choropleth,
     make_heatmap,
     make_shop_map,
     make_trend,
     make_violin,
-    members_by_zip,
     monthly_sales,
-    reason_table,
-    site_scores,
 )
 
 st.set_page_config(page_title="Salt City: Where Should We Open Next?", layout="wide")
